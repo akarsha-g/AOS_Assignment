@@ -1,0 +1,10 @@
+SE2024 | FluidSim | Scheduled: RoundRobin | Completed: 2026-03-30 17:58:16
+SE2023 | MatrixSolver | Scheduled: RoundRobin | Completed: 2026-03-30 17:58:16
+IT2024 | DataAnalysis | Scheduled: RoundRobin | Completed: 2026-03-30 17:58:16
+IT2022 | GenomeMap | Scheduled: RoundRobin | Completed: 2026-03-30 17:58:16
+CS2025 | MLTraining | Scheduled: RoundRobin | Completed: 2026-03-30 17:58:16
+CS2025 | MLTraining | Scheduled: PriorityScheduling | Completed: 2026-03-30 18:03:04
+IT2024 | DataAnalysis | Scheduled: PriorityScheduling | Completed: 2026-03-30 18:03:04
+IT2022 | GenomeMap | Scheduled: PriorityScheduling | Completed: 2026-03-30 18:03:04
+SE2023 | MatrixSolver | Scheduled: PriorityScheduling | Completed: 2026-03-30 18:03:04
+SE2024 | FluidSim | Scheduled: PriorityScheduling | Completed: 2026-03-30 18:03:04

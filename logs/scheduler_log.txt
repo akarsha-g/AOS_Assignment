@@ -1,0 +1,41 @@
+[2026-03-30 17:51:44] StudentID: SYSTEM | Job: STARTUP | Scheduler: N/A | Result: HPC Scheduler initialised
+[2026-03-30 17:52:23] StudentID: SYSTEM | Job: VIEW_QUEUE | Scheduler: N/A | Result: 5 pending job(s) displayed
+[2026-03-30 17:54:17] StudentID: IT2026 | Job: TestJob | Scheduler: SUBMISSION | Result: Job added to queue
+[2026-03-30 17:58:16] StudentID: IT2024 | Job: DataAnalysis | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 15s
+[2026-03-30 17:58:16] StudentID: SE2023 | Job: MatrixSolver | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 10s
+[2026-03-30 17:58:16] StudentID: CS2025 | Job: MLTraining | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 30s
+[2026-03-30 17:58:16] StudentID: IT2022 | Job: GenomeMap | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 20s
+[2026-03-30 17:58:16] StudentID: SE2024 | Job: FluidSim | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 5s
+[2026-03-30 17:58:16] StudentID: IT2024 | Job: DataAnalysis | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 10s
+[2026-03-30 17:58:16] StudentID: SE2023 | Job: MatrixSolver | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 5s
+[2026-03-30 17:58:16] StudentID: CS2025 | Job: MLTraining | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 25s
+[2026-03-30 17:58:16] StudentID: IT2022 | Job: GenomeMap | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 15s
+[2026-03-30 17:58:16] StudentID: SE2024 | Job: FluidSim | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 0s
+[2026-03-30 17:58:16] StudentID: SE2024 | Job: FluidSim | Scheduler: RoundRobin | Result: COMPLETED
+[2026-03-30 17:58:16] StudentID: IT2024 | Job: DataAnalysis | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 5s
+[2026-03-30 17:58:16] StudentID: SE2023 | Job: MatrixSolver | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 0s
+[2026-03-30 17:58:16] StudentID: SE2023 | Job: MatrixSolver | Scheduler: RoundRobin | Result: COMPLETED
+[2026-03-30 17:58:16] StudentID: CS2025 | Job: MLTraining | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 20s
+[2026-03-30 17:58:16] StudentID: IT2022 | Job: GenomeMap | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 10s
+[2026-03-30 17:58:16] StudentID: IT2024 | Job: DataAnalysis | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 0s
+[2026-03-30 17:58:16] StudentID: IT2024 | Job: DataAnalysis | Scheduler: RoundRobin | Result: COMPLETED
+[2026-03-30 17:58:16] StudentID: CS2025 | Job: MLTraining | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 15s
+[2026-03-30 17:58:16] StudentID: IT2022 | Job: GenomeMap | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 5s
+[2026-03-30 17:58:16] StudentID: CS2025 | Job: MLTraining | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 10s
+[2026-03-30 17:58:16] StudentID: IT2022 | Job: GenomeMap | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 0s
+[2026-03-30 17:58:16] StudentID: IT2022 | Job: GenomeMap | Scheduler: RoundRobin | Result: COMPLETED
+[2026-03-30 17:58:16] StudentID: CS2025 | Job: MLTraining | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 5s
+[2026-03-30 17:58:16] StudentID: CS2025 | Job: MLTraining | Scheduler: RoundRobin | Result: Processed 5s | Remaining: 0s
+[2026-03-30 17:58:16] StudentID: CS2025 | Job: MLTraining | Scheduler: RoundRobin | Result: COMPLETED
+[2026-03-30 18:03:04] StudentID: CS2025 | Job: MLTraining | Scheduler: PriorityScheduling | Result: Started – Priority 10, ExecTime 35s
+[2026-03-30 18:03:04] StudentID: CS2025 | Job: MLTraining | Scheduler: PriorityScheduling | Result: COMPLETED
+[2026-03-30 18:03:04] StudentID: IT2024 | Job: DataAnalysis | Scheduler: PriorityScheduling | Result: Started – Priority 8, ExecTime 20s
+[2026-03-30 18:03:04] StudentID: IT2024 | Job: DataAnalysis | Scheduler: PriorityScheduling | Result: COMPLETED
+[2026-03-30 18:03:04] StudentID: IT2022 | Job: GenomeMap | Scheduler: PriorityScheduling | Result: Started – Priority 7, ExecTime 25s
+[2026-03-30 18:03:04] StudentID: IT2022 | Job: GenomeMap | Scheduler: PriorityScheduling | Result: COMPLETED
+[2026-03-30 18:03:04] StudentID: SE2023 | Job: MatrixSolver | Scheduler: PriorityScheduling | Result: Started – Priority 6, ExecTime 15s
+[2026-03-30 18:03:04] StudentID: SE2023 | Job: MatrixSolver | Scheduler: PriorityScheduling | Result: COMPLETED
+[2026-03-30 18:03:04] StudentID: SE2024 | Job: FluidSim | Scheduler: PriorityScheduling | Result: Started – Priority 4, ExecTime 10s
+[2026-03-30 18:03:04] StudentID: SE2024 | Job: FluidSim | Scheduler: PriorityScheduling | Result: COMPLETED
+[2026-03-30 18:04:14] StudentID: SYSTEM | Job: VIEW_COMPLETED | Scheduler: N/A | Result: Completed jobs list displayed
+[2026-03-30 18:04:55] StudentID: SYSTEM | Job: EXIT | Scheduler: N/A | Result: System exited by user

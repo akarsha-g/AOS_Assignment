@@ -1,0 +1,16 @@
+[2026-03-30 18:19:32] USER: SYSTEM | ACTION: System started | STATUS: Secure Submission System initialised by user: akarsha_g
+[2026-03-30 18:21:00] USER: IT2024 | ACTION: Submit 'test_assignment.pdf' | STATUS: ACCEPTED – saved to submissions
+[2026-03-30 18:22:27] USER: IT2024 | ACTION: Submit '/tmp/test_assignment.pdf' | STATUS: REJECTED – duplicate hash
+[2026-03-30 18:23:31] USER: IT2024 | ACTION: Submit '/tmp/test_invalid.txt' | STATUS: REJECTED – invalid format .txt
+[2026-03-30 18:26:29] USER: IT2024 | ACTION: Submit '/tmp/test_toobig.pdf' | STATUS: REJECTED – file too large (6.00MB)
+[2026-03-30 18:28:36] USER: SYSTEM | ACTION: Validate '/tmp/test_assignment.pdf' | STATUS: Result: DUPLICATE
+[2026-03-30 18:29:03] USER: SYSTEM | ACTION: List submitted files | STATUS: Listed 1 file(s)
+[2026-03-30 18:30:21] USER: IT2024 | ACTION: Login attempt | STATUS: FAILED (attempt 1 of 3)
+[2026-03-30 18:31:03] USER: IT2024 | ACTION: Login attempt | STATUS: FAILED (attempt 2 of 3)
+[2026-03-30 18:31:33] USER: IT2024 | ACTION: Login attempt | STATUS: FAILED (attempt 1 of 3)
+[2026-03-30 18:32:15] USER: IT2024 | ACTION: Login attempt | STATUS: FAILED (attempt 2 of 3)
+[2026-03-30 18:32:26] USER: IT2024 | ACTION: Login attempt | STATUS: WARNING – suspicious activity (multiple attempts within 60s)
+[2026-03-30 18:32:26] USER: IT2024 | ACTION: Login attempt | STATUS: FAILED (attempt 3 of 3)
+[2026-03-30 18:32:26] USER: IT2024 | ACTION: Account lockout | STATUS: LOCKED after 3 failed attempts
+[2026-03-30 18:33:06] USER: SE2023 | ACTION: Login attempt | STATUS: SUCCESS
+[2026-03-30 18:33:39] USER: SYSTEM | ACTION: Exit | STATUS: System exited by user
