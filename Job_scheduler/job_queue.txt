@@ -1,0 +1,5 @@
+IT2024 | DataAnalysis | 20 | 8
+SE2023 | MatrixSolver | 15 | 6
+CS2025 | MLTraining | 35 | 10
+IT2022 | GenomeMap | 25 | 7
+SE2024 | FluidSim | 10 | 4
