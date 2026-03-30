@@ -28,14 +28,14 @@ AOS_Assignment1/
 
 Make all scripts executable before first run:
 
-chmod +x task1_process_manager/process_manager.sh
-chmod +x task3_submission_system/submission.sh
-chmod +x task2_job_scheduler/scheduler.py
-chmod +x task3_submission_system/validator.py
+chmod +x Process_manager/process_manager.sh
+chmod +x Submission_system/submission.sh
+chmod +x Job_scheduler/scheduler.py
+chmod +x Submission_system/validator.py
 
 # Task 1 – Process Manager
 
-cd task1_process_manager
+cd Process_manager
 bash process_manager.sh
 
 **Menu Options:**
@@ -49,7 +49,7 @@ All actions are logged to `logs/system_monitor_log.txt`.
 
 # Task 2 – HPC Job Scheduler
 
-cd task2_job_scheduler
+cd Job_scheduler
 python3 scheduler.py
 
 **Menu Options:**
@@ -69,7 +69,7 @@ All scheduling events are logged to `logs/scheduler_log.txt`.
 
 # Task 3 – Secure Submission System
 
-cd task3_submission_system
+cd Submission_system
 bash submission.sh
 
 **Menu Options:**
